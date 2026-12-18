@@ -1,0 +1,28 @@
+{
+  "dataset": "bank.csv",
+  "total_prospects": 41188,
+  "base_conversion_rate": 0.11265417111780131,
+  "breakeven_probability_cutoff": 0.06666666666666667,
+  "top_5_shap_features": [
+    {
+      "feature": "nr_employed",
+      "mean_abs_shap": 0.31560254096984863
+    },
+    {
+      "feature": "rate_x_conf_interaction",
+      "mean_abs_shap": 0.2559107840061188
+    },
+    {
+      "feature": "emp_var_rate",
+      "mean_abs_shap": 0.2065436989068985
+    },
+    {
+      "feature": "cons_conf_idx",
+      "mean_abs_shap": 0.1287873536348343
+    },
+    {
+      "feature": "has_cellular",
+      "mean_abs_shap": 0.12223773449659348
+    }
+  ]
+}

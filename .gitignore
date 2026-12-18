@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+metastore_db/
+derby.log
+outputs/spark_warehouse/

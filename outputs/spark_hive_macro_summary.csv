@@ -1,0 +1,9 @@
+rate_regime,prior_outcome,prospects,conversions,conversion_rate_pct,realized_net_margin_usd
+High Rate (>=4.5%),failure,3,1,33.33,144.0
+High Rate (>=4.5%),nonexistent,24084,1156,4.8,-80928.0
+Low Rate (<2%),success,1338,891,66.59,144324.0
+Low Rate (<2%),nonexistent,8607,1829,21.25,225936.0
+Low Rate (<2%),failure,3553,581,16.35,61944.0
+Mid Rate (2-4.5%),success,35,3,8.57,120.0
+Mid Rate (2-4.5%),nonexistent,2872,156,5.43,-6384.0
+Mid Rate (2-4.5%),failure,696,23,3.3,-4212.0
